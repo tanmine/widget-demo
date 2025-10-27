@@ -1,0 +1,3 @@
+cd widget
+python -m http.server 8000
+run test.html on another port ex: 5500, localhost...
